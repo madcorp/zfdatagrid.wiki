@@ -26,7 +26,7 @@
 |[Custom && External Filters](Custom_Filters.md) <font color='red'><b>(new)</b></font>|[Mass Actions](Mass_Actions.md) <font color='red'><b>(new)</b></font>                      |
 |[Template Based System](Templates.md)         |[Support for Extra Columns](Extra_Columns.md)                                              |
 |[Support for Extra Rows](Extra_Rows.md)       |[Auto Pagination](Pagination.md)                                                           |
-|[SQL aggregation expressions](SqlExpressions.md)|[Cache Support](Cache.md)                                                                  |
+|[SQL aggregation expressions](SqlExpressions.md)|[Cache Support](Cache)                                                                  |
 |[Plugins for content format](Plugins.md)      |[Decorators](Decorators.md)                                                                |
 |[Auto && Advanced filtering system](Filters.md)|[Fields sorting](Fields_Sorting.md)                                                        |
 |[Conditional Fields Presentation](Bvb_Grid_Deploy_Table.md)|[Option for detailed view](Detailed_View.md)                                               |
